@@ -1,0 +1,4 @@
+python-telegram-bot
+tradingview-ta
+beautifulsoup4
+requests
